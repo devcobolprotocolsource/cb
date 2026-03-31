@@ -1,0 +1,10 @@
+__pycache__/
+data/signal.json
+.venv/
+env/
+*.pyc
+*.pyo
+dist/
+build/
+node_modules/
+/.vscode/

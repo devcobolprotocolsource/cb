@@ -1,0 +1,425 @@
+{
+  "symbol": "BTCUSDT",
+  "results": [
+    {
+      "threshold": {
+        "weak": 30,
+        "strong": 60
+      },
+      "signal": {
+        "10m": {
+          "direction": "NO TRADE",
+          "probability": 0,
+          "strength": "NO DATA",
+          "score": 0,
+          "confidence": "LOW"
+        },
+        "30m": {
+          "direction": "NO TRADE",
+          "probability": 14,
+          "strength": "LOW",
+          "score": -14,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90322.91,
+          "features": {
+            "trend_strength": 0.0007559500755452421,
+            "volatility": 376.93142857142914,
+            "momentum_strength": 0.0007152342514926551,
+            "volume_strength": 0.2727261436021594
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "HIGH"
+          },
+          "meta": {
+            "ema_short": 67426.04889169041,
+            "ema_long": 67270.72241166997,
+            "rsi": 46.804065674024734,
+            "macd": {
+              "value": 100.12152079428779,
+              "signal": 127.26807416804719
+            },
+            "volume_trend": "UP"
+          }
+        },
+        "1h": {
+          "direction": "NAIK",
+          "probability": 52,
+          "strength": "MEDIUM",
+          "score": 55,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90322.91,
+          "features": {
+            "trend_strength": 0.004184653684149488,
+            "volatility": 475.96000000000015,
+            "momentum_strength": 0.00905219323948075,
+            "volume_strength": -0.1755757952769896
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 67327.987855687,
+            "ema_long": 67170.72533641601,
+            "rsi": 49.74935548023754,
+            "macd": {
+              "value": 124.52085262422042,
+              "signal": 111.27457179219854
+            },
+            "volume_trend": "DOWN"
+          }
+        },
+        "1d": {
+          "direction": "TURUN",
+          "probability": 79,
+          "strength": "STRONG",
+          "score": -84,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.01723595940326243,
+            "volatility": 2630.80357142857,
+            "momentum_strength": -0.05592524212403853,
+            "volume_strength": -0.6826050277032245
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 68790.74792364289,
+            "ema_long": 71052.68373541409,
+            "rsi": 44.19568003504233,
+            "macd": {
+              "value": -891.1911012261698,
+              "signal": -476.56668639029635
+            },
+            "volume_trend": "DOWN"
+          }
+        }
+      }
+    },
+    {
+      "threshold": {
+        "weak": 40,
+        "strong": 70
+      },
+      "signal": {
+        "10m": {
+          "direction": "NO TRADE",
+          "probability": 0,
+          "strength": "NO DATA",
+          "score": 0,
+          "confidence": "LOW"
+        },
+        "30m": {
+          "direction": "NO TRADE",
+          "probability": 14,
+          "strength": "LOW",
+          "score": -14,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.0007615606059786341,
+            "volatility": 376.93142857142914,
+            "momentum_strength": 0.0009027098406085257,
+            "volume_strength": 0.27313003500371
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "HIGH"
+          },
+          "meta": {
+            "ema_short": 67427.24889169041,
+            "ema_long": 67271.21652931703,
+            "rsi": 47.08895353230569,
+            "macd": {
+              "value": 101.12664899940137,
+              "signal": 127.4690998090699
+            },
+            "volume_trend": "UP"
+          }
+        },
+        "1h": {
+          "direction": "NAIK",
+          "probability": 52,
+          "strength": "MEDIUM",
+          "score": 55,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.004190277774938796,
+            "volatility": 475.96000000000015,
+            "momentum_strength": 0.00924123068779913,
+            "volume_strength": -0.17530541485033735
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 67329.18785568699,
+            "ema_long": 67171.21945406307,
+            "rsi": 49.96238735828491,
+            "macd": {
+              "value": 125.525980829334,
+              "signal": 111.47559743322125
+            },
+            "volume_trend": "DOWN"
+          }
+        },
+        "1d": {
+          "direction": "TURUN",
+          "probability": 79,
+          "strength": "STRONG",
+          "score": -84,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.01724361954309906,
+            "volatility": 2630.80357142857,
+            "momentum_strength": -0.055676247576373405,
+            "volume_strength": -0.6825861892970638
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 68792.43744745241,
+            "ema_long": 71053.3794216886,
+            "rsi": 44.251874997477245,
+            "macd": {
+              "value": -889.7759445310076,
+              "signal": -476.28365505126385
+            },
+            "volume_trend": "DOWN"
+          }
+        }
+      }
+    },
+    {
+      "threshold": {
+        "weak": 50,
+        "strong": 80
+      },
+      "signal": {
+        "10m": {
+          "direction": "NO TRADE",
+          "probability": 0,
+          "strength": "NO DATA",
+          "score": 0,
+          "confidence": "LOW"
+        },
+        "30m": {
+          "direction": "NAIK",
+          "probability": 47,
+          "strength": "MEDIUM",
+          "score": 45,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.0007677187827086242,
+            "volatility": 376.93142857142914,
+            "momentum_strength": 0.001108486618185876,
+            "volume_strength": 0.27365675124819266
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "HIGH"
+          },
+          "meta": {
+            "ema_short": 67428.56603454755,
+            "ema_long": 67271.7588822582,
+            "rsi": 47.40567120337688,
+            "macd": {
+              "value": 102.22989686265646,
+              "signal": 127.68974938172093
+            },
+            "volume_trend": "UP"
+          }
+        },
+        "1h": {
+          "direction": "NAIK",
+          "probability": 52,
+          "strength": "MEDIUM",
+          "score": 55,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.004196589204241289,
+            "volatility": 475.96000000000015,
+            "momentum_strength": 0.00945337271313434,
+            "volume_strength": -0.17468454607949693
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 67330.53452235367,
+            "ema_long": 67171.773963867,
+            "rsi": 50.20363951483153,
+            "macd": {
+              "value": 126.65395803730644,
+              "signal": 111.70119287481575
+            },
+            "volume_trend": "DOWN"
+          }
+        },
+        "1d": {
+          "direction": "TURUN",
+          "probability": 79,
+          "strength": "STRONG",
+          "score": -84,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.017245243102594773,
+            "volatility": 2630.80357142857,
+            "momentum_strength": -0.05562347308374549,
+            "volume_strength": -0.6825749000725445
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 68792.79554269051,
+            "ema_long": 71053.526872669,
+            "rsi": 44.26377100900386,
+            "macd": {
+              "value": -889.476001511066,
+              "signal": -476.22366644727555
+            },
+            "volume_trend": "DOWN"
+          }
+        }
+      }
+    },
+    {
+      "threshold": {
+        "weak": 35,
+        "strong": 65
+      },
+      "signal": {
+        "10m": {
+          "direction": "NO TRADE",
+          "probability": 0,
+          "strength": "NO DATA",
+          "score": 0,
+          "confidence": "LOW"
+        },
+        "30m": {
+          "direction": "NAIK",
+          "probability": 47,
+          "strength": "MEDIUM",
+          "score": 45,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.0007710004513081993,
+            "volatility": 376.93142857142914,
+            "momentum_strength": 0.001218144958803658,
+            "volume_strength": 0.27414762259653935
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "HIGH"
+          },
+          "meta": {
+            "ema_short": 67429.26793930946,
+            "ema_long": 67272.04790186604,
+            "rsi": 47.57619629092833,
+            "macd": {
+              "value": 102.81781709057395,
+              "signal": 127.80733342730443
+            },
+            "volume_trend": "UP"
+          }
+        },
+        "1h": {
+          "direction": "NAIK",
+          "probability": 52,
+          "strength": "MEDIUM",
+          "score": 55,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90316.226,
+          "features": {
+            "trend_strength": 0.004199740435428979,
+            "volatility": 475.96000000000015,
+            "momentum_strength": 0.009559293696081026,
+            "volume_strength": -0.17462300781130305
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 67331.20690330604,
+            "ema_long": 67172.05082661209,
+            "rsi": 50.32496913299058,
+            "macd": {
+              "value": 127.21714892050659,
+              "signal": 111.81383105145576
+            },
+            "volume_trend": "DOWN"
+          }
+        },
+        "1d": {
+          "direction": "TURUN",
+          "probability": 79,
+          "strength": "STRONG",
+          "score": -84,
+          "confidence": "LOW",
+          "funding_rate": 1.16e-06,
+          "open_interest": 90319.819,
+          "features": {
+            "trend_strength": 0.017248291585021076,
+            "volatility": 2630.80357142857,
+            "momentum_strength": -0.05552438055237487,
+            "volume_strength": -0.6825695186898941
+          },
+          "context": {
+            "market_type": "RANGING",
+            "volatility": "HIGH",
+            "liquidity": "LOW"
+          },
+          "meta": {
+            "ema_short": 68793.4679236429,
+            "ema_long": 71053.80373541408,
+            "rsi": 44.28609395839773,
+            "macd": {
+              "value": -888.9128106278804,
+              "signal": -476.1110282706384
+            },
+            "volume_trend": "DOWN"
+          }
+        }
+      }
+    }
+  ]
+}

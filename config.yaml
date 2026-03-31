@@ -13,4 +13,18 @@ indicator:
 
 threshold:
   strong: 70
+  medium: 45
   weak: 40
+  no_trade: 35
+
+weights:
+  trend: 1.0
+  momentum: 1.0
+  macd: 1.0
+  volume: 1.0
+  funding: 1.0
+  oi: 0.4
+
+api:
+  binance: https://api.binance.com
+  binance_futures: https://fapi.binance.com

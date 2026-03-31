@@ -1,0 +1,37 @@
+name: Run AI Trading Signal Bot
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests pyyaml pandas
+
+      - name: Run script
+        env:
+          # no secrets needed for public kline
+        run: |
+          python scripts/main.py
+
+      - name: Commit data
+        run: |
+          git config --local user.email "actions@github.com"
+          git config --local user.name "github-actions"
+          git add data/signal.json || true
+          git commit -m "ci: update signal" || echo "no changes to commit"
+          git push || echo "push failed"
